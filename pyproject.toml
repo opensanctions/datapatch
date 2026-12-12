@@ -4,7 +4,7 @@ build-backend = "hatchling.build"
 
 [project]
 name = "datapatch"
-version = "1.2.4"
+version = "1.2.5"
 description = "A library for defining rule-based overrides on messy data."
 readme = "README.md"
 license = { text = "MIT" }
@@ -40,7 +40,7 @@ dev = [
 ]
 
 [tool.bumpversion]
-current_version = "1.2.4"
+current_version = "1.2.5"
 commit = true
 tag = true
 
