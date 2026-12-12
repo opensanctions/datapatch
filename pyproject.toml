@@ -20,7 +20,7 @@ classifiers = [
     "Programming Language :: Python :: 3.13",
 ]
 requires-python = ">=3.9"
-dependencies = ["babel >= 2.9.1", "normality >= 2.1.1", "pyyaml"]
+dependencies = ["normality >= 2.1.1", "pyyaml"]
 
 [project.urls]
 Homepage = "https://github.com/opensanctions/datapatch"
